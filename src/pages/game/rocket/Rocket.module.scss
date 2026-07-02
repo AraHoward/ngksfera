@@ -1,0 +1,100 @@
+/*основные стили*/
+* {
+  border-style: none;
+}
+.aiC{
+  display: flex;
+  align-items: center;
+}
+.jcC{
+  display: flex;
+  justify-content: center;
+}
+.jcE{
+  display: flex;
+  justify-content: end;
+}
+h5{
+  color: #4DE4F2;
+  font-size: 1vw;
+}
+
+
+//стили фона
+.background{
+  background: url( "../../../assets/img/fon/bg-rocket.svg");
+  height: 100vh;
+  background-position: center center;
+  background-size: cover;
+}
+.dark{
+  background: linear-gradient(#00000080, #00000080), url("../../../assets/img/fon/bg-rocket.svg");
+  height: 100vh;
+  background-position: center center;
+  background-size: cover;
+}
+
+
+//стили кнопок
+.btnDrawing{
+  background: none;
+  position: absolute;
+  bottom: 2vh;
+  left: 12vw;
+}
+.btnDrawing img{
+  width:4vw;
+}
+.btnCheck{
+  background: none;
+  position: absolute;
+  top: 56vh;
+  right: 5vw
+
+}
+.btnCheck img{
+  width: 3vw;
+}
+.backButton {
+  position: absolute;
+  bottom: 3vh;
+  left: 1vh;
+}
+
+
+.rocketElements{
+  position: absolute;
+  top: 31vh;
+  left: 39vw;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.9vw;
+}
+.rocketElements img{
+  width: 8vw;
+}
+.drawing{
+  background: url('../../../assets/img/game_assets/game-rocket-img/drawing.svg');
+  width: 45vw;
+  height: 57vh;
+  background-size: cover;
+  background-position: center center;
+}
+.close{
+  width: 3vw;
+  margin: 0 1vw 50vh 0;
+}
+.fire{
+  position: absolute;
+  top: 72vh;
+  left: 16.4vw;
+  z-index: 1;
+  width: 8vw;
+}
+.confetti{
+  position: absolute;
+  right: 50vw
+}
+
+
+

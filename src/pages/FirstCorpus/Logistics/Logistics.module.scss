@@ -1,0 +1,70 @@
+.cont{
+  background: url("@/assets/img/fon/logist_bg.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  //height: 1080px;
+  height: 100vh;
+}
+.buttons{
+  position: fixed;
+  bottom: 1.1%;
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 400px;
+  padding-top: 30px;
+  padding-left: 30px;
+}
+.progs{
+
+  .container{
+    .truck{
+      width: 563px;
+      height: 244px;
+      position: fixed;
+      top: 52%;
+      right: 13%;
+      cursor: pointer;
+      object-fit: contain;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      img{
+        transform: translate(0px,0px);
+      }
+ }
+    .hologram{
+      position: fixed;
+      top: 22%;
+      left: 5.7%;
+      width: 420px;
+      height: 420px;
+      cursor: pointer;
+      object-fit: contain;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 1000px;
+      img{
+        transform: translate(0px,0px);
+      }
+    }
+    .cargoPacking {
+      position: fixed;
+      top: 22%;
+      left: 49%;
+      width: 20px;
+      height: 220px;
+      cursor: pointer;
+      object-fit: contain;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 1000px;
+      img {
+        transform: translate(0px, 0px);
+      }
+    }
+  }
+}

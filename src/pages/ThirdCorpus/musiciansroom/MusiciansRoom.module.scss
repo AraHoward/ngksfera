@@ -1,0 +1,101 @@
+.cont{
+  background: url("../../../assets/img/fon/fon_music.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 1080px;
+}
+.card{
+  position: absolute;
+  margin-top: 500px;
+}
+.button{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 400px;
+  padding-top: 35px;
+  padding-left: 30px;
+}
+.container {
+  width: 1500px;
+  margin: 0;
+  height: 973px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.progs{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.drums{
+  width: 600px;
+  height: 374px;
+  transform: translate(-175px, 280px);
+  border-radius: 116.8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  div{
+    position: absolute;
+    left: 270px;
+    top: 235px;
+  }
+}
+.xylophone{
+  width: 175px;
+  height: 99.24px;
+  transform: translate(225px, 190px);
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  div{
+    position: absolute;
+    left: 25px;
+    top: -20px;
+  }
+}
+.notes{
+  width: 270px;
+  height: 186.11px;
+  transform: translate(380px, 50px);
+  border-radius: 114px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  div{
+    position: absolute;
+    left: 75px;
+    top: 145px;
+  }
+}
+//.guitar, .drums, .xylophone, .notes{
+//  animation: pulse 2s linear infinite;
+//}
+//.guitar:hover {
+//  animation: none;
+//}
+//.drums:hover {
+//  animation: none;
+//}
+//.xylophone:hover {
+//  animation: none;
+//}
+//.notes:hover {
+//  animation: none;
+//}
+//
+//@keyframes pulse {
+//  0% {
+//    box-shadow: 0 0 0 0 rgba(209, 209, 209, 0.19);
+//  }
+//  70% {
+//    box-shadow: 0 0 0 15px rgba(255, 255, 255, 0.51);
+//  }
+//  100% {
+//    box-shadow: 0 0 0 0 rgba(209, 209, 209, 0.19);
+//  }
+//}

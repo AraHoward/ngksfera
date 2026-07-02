@@ -1,0 +1,241 @@
+.infoOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 20vh;
+}
+
+.infoModal {
+  background: white;
+  border-radius: 12px;
+  border: 2px solid #254f65;
+  padding: 20px;
+  width: 900px;
+  max-width: 90vw;
+  position: relative;
+  text-align: center;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+
+  .closeBtn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    padding: 0;
+  }
+
+  h2 {
+    font-family: 'Cruinn', sans-serif;
+    font-size: 36px;
+    margin-bottom: 35px;
+    margin-top: 15px;
+    color: #02068a;
+  }
+
+  p {
+    font-family: 'Cruinn', sans-serif;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 50px;
+    white-space: pre-wrap;
+    color: black;
+  }
+
+  .nextBtn {
+    background: #02068a;
+    color: white;
+    border: none;
+    padding: 20px 60px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: 'Cruinn', sans-serif;
+    font-size: 26px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+  }
+}
+
+
+.actionOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(5px);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.actionModalWrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 1200px;
+  max-width: 95vw;
+}
+
+.statusBanner {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translate(-50%, 10px);
+  background: #cc4444;
+  color: white;
+  width: 50%;
+  text-align: center;
+  padding: 15px;
+  border-radius: 20px 20px 0 0;
+  font-family: 'Cruinn', sans-serif;
+  font-size: 30px;
+  z-index: 1;
+
+  &.success {
+    background: #44cc44;
+  }
+}
+
+.actionModal {
+  background: white;
+  border-radius: 12px;
+  border: 2px solid #254f65;;
+  padding: 30px;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+
+  .closeBtn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: none;
+    border: none;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    padding: 0;
+    
+  }
+
+  h2 {
+    font-family: 'Cruinn', sans-serif;
+    font-size: 36px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 30px;
+    color: #02068a;
+  }
+
+  .subtitle {
+    font-family: 'Cruinn', sans-serif;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 60px;
+    color: #02068a ;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 40px;
+  }
+
+  .actionItem {
+    display: flex;
+    align-items: flex-start;
+    cursor: pointer;
+    font-family: 'Cruinn', sans-serif;
+    font-size: 20px;
+    user-select: none;
+
+    .checkbox {
+      width: 32px;
+      height: 32px;
+      border: 3px solid #ccc;
+      margin-right: 15px;
+      flex-shrink: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #eee;
+      
+      &.checked {
+        border-color: #44cc44;
+        background: white;
+      }
+    }
+
+    span {
+      padding-top: 2px;
+        color: black;
+    }
+  }
+
+  .bottomRow {
+    display: flex;
+    justify-content: flex-end;
+
+    .checkBtn {
+      background: #02068a;
+      color: white;
+      border: none;
+      transform: translate(15px, 15px);
+      padding: 15px 50px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-family: 'Cruinn', sans-serif;
+      font-size: 24px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+    }
+  }
+}
+
+.victoryModal {
+  background: white;
+  border-radius: 12px;
+  border: 2px solid #02068a;
+  padding: 45px;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+
+  h2 {
+    font-family: 'Cruinn', sans-serif;
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: #02068a;
+    margin-top: 0;
+  }
+
+  p {
+    font-family: 'Cruinn', sans-serif;
+    font-size: 38px;
+    margin-bottom: 50px;
+    color: black;
+  }
+
+  button {
+    background: #02068a;
+    color: white;
+    border: none;
+    padding: 15px 60px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-family: 'Cruinn', sans-serif;
+    font-size: 24px;
+  }
+}

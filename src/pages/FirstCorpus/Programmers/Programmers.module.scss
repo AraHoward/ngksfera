@@ -1,0 +1,84 @@
+
+.cont{
+  background: url("../../../assets/img/fon/prog_background.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 100vh;
+}
+.buttons{
+  position: fixed;
+  bottom: 1.1%;
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 400px;
+  padding-top: 30px;
+  padding-left: 30px;
+}
+.progs{
+
+  .container{
+
+    .siteBuild{
+      position: fixed;
+      top: 59%;
+      left: 34%;
+      width: 200px;
+      height: 320px;
+      cursor: pointer;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      div{
+        position: absolute;
+
+        top: 80px;
+      }
+    }
+    .robot{
+      position: fixed;
+      top: 47vh;
+      right: 15vw;
+      width: 320px;
+      height: 540px;
+      cursor: pointer;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      div{
+        position: absolute;
+        top: 280px;
+      }
+    }
+    .comp{
+      position: fixed;
+      top: 40%;
+      right: 68.5%;
+      width: 170px;
+      height: 300px;
+      cursor: pointer;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      div{
+        position: absolute;
+        top: 12%;
+        left: 7%;
+      }
+    }
+  }
+}
+
+.connectorIndicator{
+  position: absolute;
+  top: 83vh;
+  left: 25vw;
+}
+
+.flexboxIndicator{
+  position: absolute;
+  top: 65vh;
+  left: 51vw;
+}

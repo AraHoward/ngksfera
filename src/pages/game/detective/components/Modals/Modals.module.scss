@@ -1,0 +1,186 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modalContainer {
+  position: relative;
+  width: 1000px;
+  height: 603.73px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 60px 80px;
+  box-sizing: border-box;
+
+  &.victoryContainer {
+    justify-content: center;
+    gap: 30px;
+  }
+}
+
+.bgImg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.5));
+}
+
+.closeBtn {
+  position: absolute;
+  top: 35px;
+  right: 40px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s;
+
+  img {
+    width: 86px;
+    margin-top: 60px;
+    margin-right: 10px;
+  }
+
+  &:hover {
+    transform: scale(1.05);
+  }
+}
+
+.headerContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 25px;
+  margin-top: 60px;
+
+  &.victoryHeader {
+    margin-top: 40px;
+  }
+}
+
+.title {
+  margin-top: 10px;
+  color: #222;
+  text-align: center;
+  font-weight: 600;
+  font-family: 'Cruinn', sans-serif;
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+
+  &.uppercase {
+    text-transform: uppercase;
+  }
+
+  &.large {
+    font-size: 40px;
+  }
+
+  &.medium {
+    font-size: 36px;
+  }
+}
+
+.greyLine {
+  height: 12px;
+  background-color: #8a8075;
+  border-radius: 10px;
+
+  &.widthCase {
+    width: 220px;
+  }
+
+  &.widthClue {
+    width: 280px;
+  }
+
+  &.widthDefeat {
+    width: 600px;
+  }
+
+  &.widthVictory {
+    width: 400px;
+  }
+
+  &.widthHelp {
+    width: 120%;
+  }
+}
+
+.textBlock {
+  line-height: 1.25;
+  color: #222;
+  text-align: left;
+  font-family: 'Cruinn', sans-serif;
+  width: 100%;
+  padding: 20px 40px;
+  white-space: pre-wrap;
+  box-sizing: border-box;
+  font-size: 26px;
+
+  &.clueText {
+    flex: 1;
+    padding-left: 40px;
+    padding-right: 0;
+    font-size: 32px;
+  }
+
+  &.defeatText {
+    font-size: 28px;
+    padding: 10px 30px;
+  }
+
+  &.victoryText {
+    font-size: 28px;
+    padding: 0 80px;
+    margin-bottom: 30px;
+  }
+
+  &.helpText {
+    font-size: 21px;
+  }
+}
+
+.clueContent {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  padding: 0 50px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.clueImage {
+  width: 300px;
+  height: 300px;
+  object-fit: contain;
+  margin-left: 20px;
+}
+
+.nextCaseBtn {
+  background-color: #7A3F1A;
+  color: white;
+  border: 3px solid white;
+  outline: 2px solid #7A3F1A;
+  padding: 12px 40px;
+  border-radius: 40px;
+  cursor: pointer;
+  font-size: 32px;
+  font-weight: bold;
+  font-family: 'Cruinn', sans-serif;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  margin-top: 10px;
+}

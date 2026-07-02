@@ -1,0 +1,56 @@
+.cont{
+  background: url("../../../assets/img/fon/fon_dou.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  //height: 1080px;
+  height: 100vh;
+}
+.buttons{
+  position: fixed;
+  bottom: 1.1%;
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 400px;
+  padding-top: 30px;
+  padding-left: 30px;
+}
+.progs{
+
+  .container{
+
+    .laptop{
+      position: fixed;
+      top: 48%;
+      left: 51.25%;
+      width: 163px;
+      height: 110px;
+      cursor: pointer;
+      object-fit: contain;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      img{
+        transform: translate(0px,0px);
+      }
+    }
+    .shelfs{
+      position: fixed;
+      top: 24%;
+      right: 11.7%;
+      width: 130px;
+      height: 99px;
+      cursor: pointer;
+      object-fit: contain;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      div{
+        position: absolute;
+        right: 70px;
+        top: 40px;
+      }
+    }
+    }
+  }

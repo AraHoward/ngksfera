@@ -1,0 +1,101 @@
+.cont{
+  background: url("../../../assets/img/fon/special-kindergarten.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 1080px;
+}
+.card{
+  position: absolute;
+  margin-top: 500px;
+  z-index: 100;
+}
+.button{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 400px;
+  padding-top: 35px;
+  padding-left: 30px;
+}
+.container {
+  width: 1500px;
+  margin: 0;
+  height: 973px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.progs{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.flowers{
+  width: 303px;
+  height: 360px;
+  transform: translate(-388px, 175px);
+  border-radius: 114px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  div{
+    position: absolute;
+    left: 58px;
+    top: 265px;
+  }
+}
+.tent{
+  width: 650px;
+  height: 520px;
+  transform: translate(210px, 180px);
+  border-radius: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  div{
+    position: absolute;
+    left: 255px;
+    top: 280px;
+  }
+}
+
+.detispec {
+  width: 300px;
+  height: 300px;
+  transform: translate(-50px, -150px);
+  border-radius: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  div{
+    position: absolute;
+    left: -130px;
+    top: 650px;
+  }
+}
+//.flowers, .tent {
+//  animation: pulse 2s linear infinite;
+//}
+//.wheelchair:hover {
+//  animation: none;
+//}
+//.telescope:hover {
+//  animation: none;
+//}
+//.сrescent:hover {
+//  animation: none;
+//}
+//
+//@keyframes pulse {
+//  0% {
+//    box-shadow: 0 0 0 0 rgba(209, 209, 209, 0.19);
+//  }
+//  70% {
+//    box-shadow: 0 0 0 15px rgba(255, 255, 255, 0.51);
+//  }
+//  100% {
+//    box-shadow: 0 0 0 0 rgba(209, 209, 209, 0.19);
+//  }
+//}

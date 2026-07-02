@@ -1,0 +1,52 @@
+.cont{
+  background: url("../../../assets/img/fon/economic2.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  //height: 1080px;
+  height: 100vh;
+}
+.buttons{
+  position: fixed;
+  bottom: 1.1%;
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 400px;
+  padding-top: 30px;
+  padding-left: 30px;
+}
+.progs{
+
+  .container{
+
+    .doska{
+      width: 845px;
+      height: 470px;
+      position: fixed;
+      top: 6%;
+      left: 27.5%;
+      cursor: pointer;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      img{
+        transform: translate(0px,0px);
+      }
+    }
+    .stol{
+      position: fixed;
+      top: 62%;
+      right: 9%;
+      width: 431px;
+      height: 120px;
+      cursor: pointer;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      img{
+        transform: translate(0px,0px);
+      }
+    }
+  }
+}

@@ -1,0 +1,193 @@
+.gameContainer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  width: 100vw;
+  height: 100vh;
+  font-family: 'Cruinn', sans-serif;
+  overflow: hidden;
+  padding: 20px;
+  box-sizing: border-box;
+  background-image: url('../../../assets/img/facemoney/заднийфон.png');
+  background-size: cover;
+  background-position: center;
+  z-index: 1;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    backdrop-filter: blur(5px);
+    background-color: rgba(0, 0, 0, 0.1);
+    z-index: 0;
+  }
+}
+
+.mainContentWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  padding: 50px 0px;
+}
+
+.header {
+  text-align: center;
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+
+  p {
+    margin: 0;
+    font-size: 32px;
+    color: #ffffff;
+  }
+
+  h2 {
+    margin: 5px 0 0;
+    font-size: 40px;
+    font-weight: normal;
+    color: #ffffff;
+  }
+}
+
+.banknoteArea {
+  position: relative;
+  width: 90%;
+  max-width: 1400px;
+  background-color: transparent;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  margin: auto;
+  overflow: hidden;
+
+  .mainImage {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .ufOverlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #3f3279cc;
+    pointer-events: none;
+    mix-blend-mode: multiply;
+  }
+}
+
+.marker {
+  position: absolute;
+  width: 65px;
+  height: 65px;
+  cursor: pointer;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+
+.bottomBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1400px;
+  padding: 0 20px;
+  margin-bottom: 20px;
+}
+
+.leftControls {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex: 1;
+}
+
+.helpBtn {
+  background-color: rgba(0, 0, 0, 0.302);
+  border: 1px solid white;
+  border-radius: 15px;
+  cursor: pointer;
+  height: 65px;
+  width: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  transform: translateX(20px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+
+  img {
+    height: 100%;
+    object-fit: contain;
+    margin-left: 7px;
+  }
+}
+
+.toggles {
+  display: flex;
+  gap: 40px;
+  flex: 2;
+  justify-content: center;
+}
+
+.toggleGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.toggleLabel {
+  font-size: 30px;
+  color: #ffffff;
+}
+
+.toggleImageBtn {
+  cursor: pointer;
+
+  img {
+    height: 45px;
+    width: auto;
+  }
+}
+
+.rightControls {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.checkBtn {
+  background-color: rgba(0, 0, 0, 0.302);
+  border: 1px solid white;
+  border-radius: 15px;
+  color: white;
+  font-size: 28px;
+  width: 260px;
+  padding: 0;
+  cursor: pointer;
+  font-family: 'Cruinn', sans-serif;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+}
+
+.errorGlow {
+  border-radius: 100%;
+  box-shadow: 0 0 10px 1px rgb(0, 72, 255);
+  background-color: rgba(0, 72, 255, 0.4);
+}
